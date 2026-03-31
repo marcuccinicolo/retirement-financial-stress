@@ -1,0 +1,16 @@
+# Escludi dati grezzi e processati
+*.dta
+*.csv
+*.xlsx
+data/
+
+# Escludi file temporanei di Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Escludi file di sistema e IDE
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
+.idea/
